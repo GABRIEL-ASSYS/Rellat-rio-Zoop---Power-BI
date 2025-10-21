@@ -1,4 +1,4 @@
-# 📊 Zoop Store - PowerBI
+# 📊 Zoop - PowerBI
 
 Este projeto foi desenvolvido durante um curso da Alura, com o objetivo de fazer análises de pontos dos funcionários da Zoop.
 
